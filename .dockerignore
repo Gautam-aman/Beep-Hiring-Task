@@ -1,0 +1,5 @@
+*
+!jobfeed/
+!jobfeed/*.py
+!data/
+!data/jobs.json
